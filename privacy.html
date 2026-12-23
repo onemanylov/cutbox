@@ -29,7 +29,7 @@
     <section>
       <p class="meta">Effective date: December 23, 2026</p>
       <h2>1. Privacy by Default</h2>
-      <p>Cutbox is designed so your personal stamp collection stays yours. We do not display third-party advertisements, do not sell your personal data, and do not include third-party advertising trackers or cross-app analytics SDKs.</p>
+      <p>Cutbox is designed so your personal stamp collection stays yours. We do not display third-party advertisements, do not sell your personal data, and do not include third-party advertising trackers.</p>
 
       <h2>2. Data Stored Locally on Your Device</h2>
       <p>By default, your stamps, folders, notes, calendar entries, map pins, 3D sketchbook customization, language preference, theme preference, and blocked-author list are stored locally on your iPhone. Cutbox does not upload your private library to external servers.</p>
@@ -43,9 +43,12 @@
 
       <h2>4. Subscriptions, profiles and the feed</h2>
       <p>Apple processes subscription payments. Cutbox uses StoreKit to check product and transaction information, validity, expiration and revocation on your device. Cutbox does not receive your payment card details. Signing in to a Cutbox profile is optional.</p>
-      <p>In version 1.1.0, completing profile setup can send the display name, handle, biography, timestamp and an identifier (your app-specific Sign in with Apple identifier or a generated ID) to the public database of Apple CloudKit. These fields may be visible to others. Only use information you want to make public. If you enter an email address, its prefix can prefill your name and handle; review these before continuing. You may also grant Apple permission to supply your name and email.</p>
+      <p>In early 1.1.0 test builds (through build 8), completing profile setup can send the display name, handle, biography, timestamp and an identifier (your app-specific Sign in with Apple identifier or a generated ID) to the public database of Apple CloudKit. These fields may be visible to others. Only use information you want to make public. If you enter an email address, its prefix can prefill your name and handle; review these before continuing. You may also grant Apple permission to supply your name and email.</p>
       <p>New boards, stamps added to your profile, profile pictures and banners in this flow are stored on your device. The feed can download and cache other content from CloudKit. Reports send a post identifier, author identifier, reason and date to CloudKit for moderation. Blocking and hiding content work locally.</p>
       <p>Apple device motion is processed locally for stamp wall effects. Onboarding choices such as topics, colors and your suggested handle are saved on this device. You can change device permissions in iPhone Settings.</p>
+      <h3>Subscription and onboarding analytics (starting in build 10)</h3>
+      <p>We use RevenueCat to process subscription records, including product, transaction and renewal information, and to understand subscription status. Apple handles payment. We use Statsig to measure screen visits, setup interactions, skips, back and next taps, paywall views, plan selection, purchase and restore outcomes and access to the app. We do not send your photos, profile, typed username, answers or motion readings to these services.</p>
+      <p>These events include a randomly assigned RevenueCat app user ID shared with Statsig to relate steps to subscription outcomes, session and event identifiers, timestamps, app build and test or production environment. Requests may include technical information such as IP address and device or app version. We use this information for app operation and analytics, not advertising or tracking across other companies’ apps. Events may queue on the device until sent. To request deletion or ask about retention, contact us below. See <a href="https://www.revenuecat.com/privacy/">RevenueCat</a> and <a href="https://www.statsig.com/privacy">Statsig</a>.</p>
       <h2>5. Account &amp; Data Deletion</h2>
       <p>Use Settings → Delete Account in Cutbox to remove your profile and request removal of associated CloudKit records. This keeps your personal collection. For assistance, including if access has expired, you are signed out, or a request failed, contact <a href="mailto:sanfunt@gmail.com">sanfunt@gmail.com</a> with your handle. Never send a password. Deleting the app alone does not delete CloudKit records. Cancel subscriptions separately in Apple Account settings.</p>
 
