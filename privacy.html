@@ -27,7 +27,7 @@
     </header>
 
     <section>
-      <p class="meta">Effective date: December 11, 2026</p>
+      <p class="meta">Effective date: December 23, 2026</p>
       <h2>1. Privacy by Default</h2>
       <p>Cutbox is designed so your personal stamp collection stays yours. We do not display third-party advertisements, do not sell your personal data, and do not include third-party advertising trackers or cross-app analytics SDKs.</p>
 
@@ -41,16 +41,13 @@
         <li><strong>Location (Optional):</strong> Used only if you allow it to tag newly punched stamps with a city or coordinates so they appear on your personal Map tab.</li>
       </ul>
 
-      <h2>4. Optional Account &amp; Community Feed (Apple CloudKit)</h2>
-      <p>Creating an account is completely optional. If you sign in with <strong>Sign in with Apple</strong> (or email) and publish stamps or boards to the community Feed:</p>
-      <ul>
-        <li>We store your chosen display name, username handle, bio, profile avatar/banner, and the stamps or boards you explicitly publish using Apple's <strong>iCloud CloudKit</strong> infrastructure.</li>
-        <li>Published community posts, boards, and public profile fields are visible to other Cutbox users browsing the Feed.</li>
-        <li>If you submit a content report, the report details (target post ID and reason) are stored via CloudKit solely for moderation and community safety review.</li>
-      </ul>
-
+      <h2>4. Subscriptions, profiles and the feed</h2>
+      <p>Apple processes subscription payments. Cutbox uses StoreKit to check product and transaction information, validity, expiration and revocation on your device. Cutbox does not receive your payment card details. Signing in to a Cutbox profile is optional.</p>
+      <p>In version 1.1.0, completing profile setup can send the display name, handle, biography, timestamp and an identifier (your app-specific Sign in with Apple identifier or a generated ID) to the public database of Apple CloudKit. These fields may be visible to others. Only use information you want to make public. If you enter an email address, its prefix can prefill your name and handle; review these before continuing. You may also grant Apple permission to supply your name and email.</p>
+      <p>New boards, stamps added to your profile, profile pictures and banners in this flow are stored on your device. The feed can download and cache other content from CloudKit. Reports send a post identifier, author identifier, reason and date to CloudKit for moderation. Blocking and hiding content work locally.</p>
+      <p>Apple device motion is processed locally for stamp wall effects. Onboarding choices such as topics, colors and your suggested handle are saved on this device. You can change device permissions in iPhone Settings.</p>
       <h2>5. Account &amp; Data Deletion</h2>
-      <p>You can permanently delete your Cutbox account and all community posts and profile records you published at any time directly inside the app via <strong>Settings → Account → Delete Account</strong>. Uninstalling Cutbox permanently removes all locally stored stamps and preferences from your device.</p>
+      <p>Use Settings → Delete Account in Cutbox to remove your profile and request removal of associated CloudKit records. This keeps your personal collection. For assistance, including if access has expired, you are signed out, or a request failed, contact <a href="mailto:sanfunt@gmail.com">sanfunt@gmail.com</a> with your handle. Never send a password. Deleting the app alone does not delete CloudKit records. Cancel subscriptions separately in Apple Account settings.</p>
 
       <h2>6. Children's Privacy</h2>
       <p>Cutbox is not directed to children under 13 (or the applicable minimum digital consent age in your jurisdiction), and we do not knowingly collect personal information from children.</p>
